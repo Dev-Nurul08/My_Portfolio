@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* 1. RETRO COLORS */
+  --color-retro-bg: #0f0f1a;
+  --color-neon-pink: #ff00ff;
+  --color-neon-cyan: #00ffff;
+  --color-neon-lime: #39ff14;
+  --color-retro-gray: #c0c0c0;
+  --color-retro-dark: #808080;
+  --color-win-blue: #000080;
+
+  /* 2. PIXEL FONTS */
+  --font-pixel: "Press Start 2P", cursive;
+  --font-terminal: "VT323", monospace;
+
+  /* 3. 3D SHADOWS */
+  --shadow-retro: 4px 4px 0px 0px #000000;
+  --shadow-win-out: inset -2px -2px #0a0a0a, inset 2px 2px #dfdfdf, inset -4px -4px #808080, inset 4px 4px #ffffff;
+  --shadow-win-in: inset -2px -2px #ffffff, inset 2px 2px #0a0a0a, inset -4px -4px #dfdfdf, inset 4px 4px #808080;
+
+  /* 4. ANIMATIONS */
+  --animate-blink: blink 1s step-end infinite;
+  
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+}
+
+/* --- CRT SCANLINES --- */
+.crt::before {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 50;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+}
+
+/* --- SCROLLBAR --- */
+::-webkit-scrollbar { width: 16px; background: #c0c0c0; }
+::-webkit-scrollbar-thumb {
+    background: #808080;
+    border: 2px solid #fff;
+    box-shadow: inset -2px -2px #000;
+}
+::-webkit-scrollbar-track {
+    background: #dfdfdf;
+    background-image: linear-gradient(45deg, #c0c0c0 25%, transparent 25%, transparent 75%, #c0c0c0 75%, #c0c0c0), linear-gradient(45deg, #c0c0c0 25%, transparent 25%, transparent 75%, #c0c0c0 75%, #c0c0c0);
+    background-size: 4px 4px;
+}

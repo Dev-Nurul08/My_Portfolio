@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYSTEM.ROOT | Portfolio</title>
+    
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body class="bg-retro-bg text-gray-100 font-terminal overflow-x-hidden crt relative selection:bg-neon-pink selection:text-white">
+
+    <nav class="fixed top-0 w-full z-40 bg-retro-gray border-b-4 border-white shadow-retro flex justify-between items-center p-2">
+        <div class="flex items-center gap-2">
+            <div class="w-6 h-6 bg-gradient-to-br from-neon-pink to-win-blue animate-pulse border border-black"></div>
+            <span class="font-pixel text-xs text-black tracking-widest">OS_VER_2.0</span>
+        </div>
+        <div class="hidden md:flex gap-4">
+            <button onclick="scrollToSection('about')" class="cursor-pointer bg-retro-gray px-4 py-1 text-black border-2 border-t-white border-l-white border-b-black border-r-black hover:bg-win-blue hover:text-white active:border-t-black active:border-l-black text-xl uppercase transition-colors">About</button>
+            <button onclick="scrollToSection('projects')" class="cursor-pointer bg-retro-gray px-4 py-1 text-black border-2 border-t-white border-l-white border-b-black border-r-black hover:bg-win-blue hover:text-white active:border-t-black active:border-l-black text-xl uppercase transition-colors">Projects</button>
+            <button onclick="scrollToSection('contact')" class="cursor-pointer bg-retro-gray px-4 py-1 text-black border-2 border-t-white border-l-white border-b-black border-r-black hover:bg-win-blue hover:text-white active:border-t-black active:border-l-black text-xl uppercase transition-colors">Contact</button>
+        </div>
+        <div id="clock" class="bg-black text-neon-lime px-3 py-1 font-pixel text-xs border-2 border-gray-600 shadow-win-in">
+            00:00:00
+        </div>
+    </nav>
+
+    <main class="container mx-auto mt-24 px-4 pb-20 space-y-24">
+
+        <section id="hero" class="relative pt-10">
+            <div class="bg-black border-4 border-gray-600 shadow-retro p-1 w-full max-w-4xl mx-auto">
+                <div class="bg-retro-gray flex justify-between items-center px-2 py-1 mb-2 border-b-2 border-gray-600">
+                    <span class="text-black font-pixel text-xs">C:\USERS\DEV\PORTFOLIO.EXE</span>
+                    <div class="flex gap-1">
+                        <div class="w-3 h-3 bg-yellow-400 border border-black"></div>
+                        <div class="w-3 h-3 bg-green-500 border border-black"></div>
+                        <div class="w-3 h-3 bg-red-500 border border-black hover:bg-red-600 cursor-pointer"></div>
+                    </div>
+                </div>
+                <div class="p-6 min-h-[300px] font-terminal text-2xl text-neon-lime leading-relaxed">
+                    <p class="mb-4">Loading modules... <span class="text-green-700">OK</span></p>
+                    <p>> Hello, User.</p>
+                    <p>> My name is <span class="text-neon-pink font-bold text-3xl drop-shadow-md">Nurul Shaikh</span></p>
+                    <p>> I am a <span id="typewriter" class="text-neon-cyan"></span><span class="animate-blink bg-neon-lime text-black inline-block w-3 h-6 align-middle ml-1"></span></p>
+                    <br>
+                    <div class="mt-8">
+                        <a href="#projects" class="inline-block bg-neon-pink text-black px-6 py-3 font-pixel text-xs hover:scale-105 transition-transform border border-black shadow-retro cursor-pointer">
+                            INITIALIZE_PROJECTS()
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="grid md:grid-cols-2 gap-8 items-center">
+            <div class="bg-white p-2 shadow-win-out border-2 border-gray-400 transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                <div class="bg-win-blue h-8 flex items-center justify-between px-2 mb-1">
+                    <span class="text-white font-pixel text-[10px]">profile.bmp</span>
+                    <button class="text-white font-bold text-xs bg-gray-400 px-1 border border-white border-b-black border-r-black">X</button>
+                </div>
+                <div class="relative w-full h-64 bg-gray-800 overflow-hidden flex items-center justify-center border-2 border-t-black border-l-black border-b-white border-r-white">
+                    <img src="https://picsum.photos/seed/tech/600/600" class="w-full h-full object-cover grayscale contrast-125 opacity-80" alt="Profile">
+                    <div class="absolute inset-0 z-10 flex items-center justify-center">
+                        <div class="bg-black/70 p-4 border border-neon-lime text-neon-lime font-pixel text-xs text-center">
+                            // CREATIVE<br>ENTITY
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-retro-gray p-1 shadow-win-ou">
+                <div class="bg-win-blue px-2 py-1 flex justify-between items-center mb-1">
+                    <span class="text-white font-bold font-pixel text-xs">Notepad.exe</span>
+                </div>
+                <div class="bg-white text-black p-6 font-terminal text-xl border-2 border-t-black border-l-black border-b-white border-r-white shadow-win-in h-full">
+                    <p class="mb-4 font-bold">Subject: About Me</p>
+                    <p class="mb-4">I build retro-futuristic web experiences.</p>
+                    <div class="bg-yellow-100 p-2 border border-dashed border-black">
+                        <span class="font-bold underline">Stack:</span>
+                        <ul class="list-disc pl-6">
+                            <li>HTML5 / CSS3 / JS</li>
+                            <li>Tailwind CSS v4</li>
+                            <li>React / Vite</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-1 flex-grow bg-neon-pink shadow-md"></div>
+                <h2 class="text-3xl md:text-5xl font-pixel text-neon-cyan shadow-retro bg-black px-4">PROJECTS</h2>
+                <div class="h-1 flex-grow bg-neon-pink shadow-md"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group bg-retro-gray p-1 hover:-translate-y-2 transition-transform duration-200">
+                    <div class="border-2 border-white border-b-black border-r-black h-full flex flex-col">
+                        <div class="bg-win-blue p-1"><span class="text-white font-pixel text-[10px]">SHOP.EXE</span></div>
+                        <div class="bg-black h-40 relative overflow-hidden border-b-2 border-black">
+                            <img src="https://picsum.photos/seed/1/400/300" class="w-full h-full object-cover filter contrast-125" alt="Project">
+                        </div>
+                        <div class="p-4 flex-grow flex flex-col">
+                            <h3 class="font-bold font-terminal text-2xl text-black">Retro Shop</h3>
+                            <button class="mt-4 cursor-pointer bg-retro-gray px-3 py-1 border-2 border-t-white border-l-white border-b-black border-r-black text-black text-xs font-bold active:border-t-black active:border-l-black hover:bg-gray-200">OPEN</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="group bg-retro-gray p-1 hover:-translate-y-2 transition-transform duration-200">
+                    <div class="border-2 border-white border-b-black border-r-black h-full flex flex-col">
+                        <div class="bg-win-blue p-1"><span class="text-white font-pixel text-[10px]">GAME.DLL</span></div>
+                        <div class="bg-black h-40 relative overflow-hidden border-b-2 border-black">
+                            <img src="https://picsum.photos/seed/2/400/300" class="w-full h-full object-cover filter sepia" alt="Project">
+                        </div>
+                        <div class="p-4 flex-grow flex flex-col">
+                            <h3 class="font-bold font-terminal text-2xl text-black">RPG Game</h3>
+                            <button class="mt-4 cursor-pointer bg-retro-gray px-3 py-1 border-2 border-t-white border-l-white border-b-black border-r-black text-black text-xs font-bold active:border-t-black active:border-l-black hover:bg-gray-200">OPEN</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="group bg-retro-gray p-1 hover:-translate-y-2 transition-transform duration-200">
+                    <div class="border-2 border-white border-b-black border-r-black h-full flex flex-col">
+                        <div class="bg-win-blue p-1"><span class="text-white font-pixel text-[10px]">BOT.BAT</span></div>
+                        <div class="bg-black h-40 relative overflow-hidden border-b-2 border-black">
+                            <img src="https://picsum.photos/seed/3/400/300" class="w-full h-full object-cover filter hue-rotate-90" alt="Project">
+                        </div>
+                        <div class="p-4 flex-grow flex flex-col">
+                            <h3 class="font-bold font-terminal text-2xl text-black">AI Chat</h3>
+                            <button class="mt-4 cursor-pointer bg-retro-gray px-3 py-1 border-2 border-t-white border-l-white border-b-black border-r-black text-black text-xs font-bold active:border-t-black active:border-l-black hover:bg-gray-200">OPEN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="max-w-3xl mx-auto">
+            <div class="bg-retro-gray p-1 shadow-win-out">
+                <div class="bg-win-blue px-2 py-1 mb-1">
+                    <span class="text-white font-bold font-pixel text-xs">New Message</span>
+                </div>
+                <div class="bg-retro-gray p-4 border-2 border-t-white border-l-white border-b-black border-r-black">
+                    <div class="space-y-2 mb-4 text-black font-terminal text-xl">
+                        <div class="flex items-center gap-2">
+                            <label class="w-16 text-right">To:</label>
+                            <div class="flex-grow bg-white border-2 border-b-white border-r-white border-t-gray-600 border-l-gray-600 px-2 py-1 shadow-win-in">shaikhnurul8200@gmail.com</div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <label class="w-16 text-right">From:</label>
+                            <input type="email" placeholder="email@address.com" class="flex-grow bg-white border-2 border-b-white border-r-white border-t-gray-600 border-l-gray-600 px-2 py-1 shadow-win-in focus:outline-none focus:bg-yellow-50">
+                        </div>
+                    </div>
+                    <textarea class="w-full h-40 bg-white border-2 border-b-white border-r-white border-t-gray-600 border-l-gray-600 p-2 font-terminal text-xl text-black resize-none focus:outline-none focus:bg-yellow-50 shadow-win-in" placeholder="Type message..."></textarea>
+                    <div class="mt-4 flex justify-end">
+                        <button class="cursor-pointer flex items-center gap-2 bg-retro-gray px-6 py-2 border-2 border-t-white border-l-white border-b-black border-r-black text-black active:border-t-black active:border-l-black hover:bg-gray-200">
+                            <span class="font-pixel text-xs">SEND</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-retro-gray border-t-4 border-white text-center py-6 mt-12 mb-0">
+        <p class="font-pixel text-[10px] text-black">© 2024 ALEX DEV.</p>
+    </footer>
+
+    <script>
+        // Clock
+        setInterval(() => {
+            const now = new Date();
+            const el = document.getElementById('clock');
+            if(el) el.textContent = now.toLocaleTimeString('en-US', { hour12: false });
+        }, 1000);
+
+        // Typewriter
+        const text = "Full Stack Developer";
+        let i = 0;
+        function typeWriter() {
+            const el = document.getElementById('typewriter');
+            if (el && i < text.length) {
+                el.textContent += text.charAt(i);
+                i++;
+                setTimeout(typeWriter, 150); 
+            }
+        }
+        setTimeout(typeWriter, 1000);
+
+        // Scroll
+        window.scrollToSection = function(id) {
+            const el = document.getElementById(id);
+            if(el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
