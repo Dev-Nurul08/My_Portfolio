@@ -1,0 +1,12 @@
+playwright
+pandas
+requests
+beautifulsoup4
+tqdm
+tabulate
+flask
+python-docx
+
+# pip install pandas googlesearch-python python-docx flask
+# pip install requests beautifulsoup4
+# pip install -r requirements.txt
